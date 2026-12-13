@@ -3,7 +3,7 @@
 
 package:
   name: r-stinepack
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 536c7a923064fd02eaa31161dd55d92369566fb351fbaee1ec188b1980438686
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
